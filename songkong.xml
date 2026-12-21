@@ -13,7 +13,7 @@
   <Category>MediaApp:Music</Category>
   <WebUI>http://[IP]:[PORT:4567]/</WebUI>
   <TemplateURL>https://github.com/ijabz/songkong_unraid/raw/master/songkong.xml</TemplateURL>
-  <Icon>http://www.jthink.net/songkong/images/songkong_icon256.png</Icon>
+  <Icon>https://raw.githubusercontent.com/ijabz/songkong_unraid/master/images/songkong-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
